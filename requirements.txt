@@ -1,0 +1,6 @@
+patchright
+gspread
+google-auth
+httpx
+requests
+pyyaml
